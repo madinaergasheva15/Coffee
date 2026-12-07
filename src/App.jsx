@@ -1,7 +1,12 @@
+import Header from "./components/Header/Header";
+import "./App.css";
+
 const App = () => {
   return (
     <div>
-      <h1>Loyiha</h1>
+      <h1>
+        <Header/>
+      </h1>
     </div>
   )
 }

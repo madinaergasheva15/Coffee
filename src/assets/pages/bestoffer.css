@@ -1,0 +1,164 @@
+.offer-section {
+  background-color: #ffffff;
+  padding: 90px 0;
+  color: #111111;
+}
+
+.offer-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.offer-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.offer-header p {
+  color: #666666;
+  font-size: 15px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.slider-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.circle-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f8b4a6;
+  color: #ffffff;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.circle-btn.active,
+.circle-btn:hover {
+  background-color: #ff4b2b;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.offer-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.offer-img-box {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.offer-img-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.offer-price {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.offer-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.offer-desc {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.offer-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  height: 44px;
+  overflow: hidden;
+}
+
+.qty-value {
+  width: 44px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.qty-buttons {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #d4d4d4;
+  height: 100%;
+}
+
+.qty-buttons button {
+  flex: 1;
+  width: 28px;
+  border: none;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.qty-buttons button:first-child {
+  border-bottom: 1px solid #d4d4d4;
+}
+
+.qty-buttons button:hover {
+  background: #f5f5f5;
+}
+
+.delivery-btn {
+  flex: 1;
+  height: 44px;
+  background-color: #ff4b2b;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delivery-btn:hover {
+  background-color: #e03c1f;
+}
+
+@media (max-width: 900px) {
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+}
