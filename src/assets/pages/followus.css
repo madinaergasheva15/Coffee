@@ -1,0 +1,64 @@
+.follow-section {
+  background-color: #0d0705;
+  background-image: url("../assets/beans-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 90px 20px;
+  position: relative;
+}
+
+.follow-overlay {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.follow-label {
+  display: inline-block;
+  color: #ff4b2b;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.follow-section h2 {
+  font-size: 36px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+  font-size: 16px;
+  color: #e0e0e0;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  border-color: #ff4b2b;
+  background-color: #ff4b2b;
+}
